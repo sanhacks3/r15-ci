@@ -1,0 +1,8 @@
+name: CI
+on: [pull_request]
+jobs:
+  suite:
+    name: TestSuite
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "text chosen by outsider OUT-ci-5b7e"; exit 1
